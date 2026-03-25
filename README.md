@@ -3,7 +3,6 @@
 
 ## 📁 2. Guessing-Number
 
- id="readme2"
 
 # Number Guessing Game
 
